@@ -16,6 +16,8 @@ using namespace std;
 
 // BAGIAN 3: FUNGSI UTAMA
 int main() {
+    
+    cout << "Hello World" << endl;
    
 
 
