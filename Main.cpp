@@ -33,7 +33,34 @@ bool tanyaLagi() {
 
 
 // BAGIAN 2: FUNGSI LOGIKA INTI 
+string dapatkanPilihanKomputer(int angkaAcak) {
+    // Kita gunakan modulo 3 untuk mendapatkan 3 kemungkinan hasil (0, 1, atau 2)
+    int pilihanComp = angkaAcak % 3;
+    if (pilihanComp == 0) {
+        return "gajah";
+    } else if (pilihanComp == 1) {
+        return "orang";
+    } else {
+        return "semut";
+    }
+}
 
+
+string tentukanHasil(string p, string comp) {
+    if (p == comp) {
+        return "SERI!";
+    }
+    if (p == "gajah") {
+        return (comp == "orang") ? "MENANG!" : "KALAH!";
+    }
+    if (p == "orang") {
+        return (comp == "gajah") ? "KALAH!" : "MENANG!";
+    }
+    if (p == "semut") {
+        return (comp == "orang") ? "KALAH!" : "MENANG!";
+    }
+    return "memasukkan pilihan yang salah!";
+}
 
 
 
